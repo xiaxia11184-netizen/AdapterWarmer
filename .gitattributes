@@ -1,0 +1,4 @@
+* text=auto
+*.cmd -text
+*.md text eol=lf
+*.yml text eol=lf
